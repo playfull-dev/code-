@@ -1,0 +1,19 @@
+How to use this script:
+
+In Unity, create a new C# script and paste this code
+Attach it to your Main Camera (or any camera object)
+Adjust settings in the Inspector:
+
+Move Speed: How fast the camera moves
+Sprint Multiplier: Speed boost when holding Shift
+Mouse Sensitivity: How fast the camera rotates
+
+
+
+Controls:
+
+W/A/S/D - Move forward/left/backward/right
+Q/E - Move down/up
+Mouse - Look around
+Left Shift - Sprint (move faster)
+Escape - Unlock cursor
